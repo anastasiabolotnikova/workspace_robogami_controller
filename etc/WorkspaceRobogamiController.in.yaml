@@ -1,0 +1,101 @@
+# Checks mc_robogami's workspace of an arm: drives the arm to targets just inside and just outside it
+# (scripts/check_targets.py). Keep modules, torsoTiltDeg and dynamics.stallTorqueFraction matching the targets' case.
+Managed: false
+StepByStep: false
+IdleKeepState: true
+StatesLibraries:
+- "@MC_STATES_DEFAULT_RUNTIME_INSTALL_PREFIX@"
+- "@MC_STATES_RUNTIME_INSTALL_PREFIX@"
+StatesFiles:
+- "@MC_STATES_DEFAULT_RUNTIME_INSTALL_PREFIX@/data"
+- "@MC_STATES_RUNTIME_INSTALL_PREFIX@/data"
+VerboseStateFactory: false
+
+MainRobot:
+  name: torso
+
+# Arm, base to tip: big, medium, small (arms in mc_robogami/workspace/workspaces.yaml)
+modules: [big, medium, small]
+# Rotation of each module on the one below about the connection axis, deg, one per connection (as the workspace's
+# "yaw" in mc_robogami/workspace/workspaces.yaml); default all 0
+# connectionYawDeg: [60.0, 0.0]
+
+# Torso tilt about its y axis, deg (positive: leaning forward). Workspace cases: 0 = x_up, 45 = x_up_tilt45
+torsoTiltDeg: 0.0
+torsoPosition: [0.0, 0.0, 1.0]
+torsoStiffness: 1000.0
+torsoWeight: 10000.0
+
+# Optional start configuration of the arm: a file with initialPosture (scripts/start_configuration.py), or
+# initialPosture: {robogami_1: {joint: angle, ...}, ...} here. Empty: mc_robogami's default stance.
+initialPostureFile: ""
+
+# mc_robogami's workspace of this arm in the GUI: the case of the arm base's gravity direction (torso tilt 0: x_up,
+# 45: x_up_tilt45), or the geometric one with dynamics disabled. directory: empty for mc_robogami's install folder.
+# arm: a named arm instead (e.g. B-M-S-yaw60, with connectionYawDeg: [60.0, 0.0]); file: a given .ws
+workspace:
+  show: true
+  color: [0.2, 0.6, 1.0, 0.25]
+  directory: ""
+  arm: ""
+  file: ""
+
+constraints:
+- type: contact
+
+# Joint position and velocity limits when dynamics is disabled
+moduleKinematicsDamper: [0.1, 0.01, 0.5]
+
+# Motor torque limits (as in pbvs_robogami_controller): every motor within stallTorqueFraction of its stall torque
+# (URDF effort), passive joints not actuated, contact surfaces that transmit a full wrench. Static and dynamic torques
+# both count here, while the workspace counts static torques only: move slowly (low target stiffness) to compare.
+# false: joint and distance limits only (the geometric workspace).
+dynamics:
+  enabled: true
+  motors: [l1, l2, l3]
+  stallTorqueFraction: 0.3
+  passiveTorqueLimit: 0.0
+  rigidSurfaces: [Base, Top, Leg2, Leg3, TopLeg2, TopLeg3]
+  rigidSurfaceRadius: 0.01
+  damper: [0.1, 0.01, 0.5]
+  velocityPercent: 0.5
+
+modulePostureStiffness: 0.5
+modulePostureWeight: 0.1
+moduleJointWeights:
+  x_l1rotx: 0.001
+  x_l1roty: 0.001
+  x_l1top: 0.001
+  x_l2rotx: 0.001
+  x_l2roty: 0.001
+  x_l2top: 0.001
+  x_l3rotx: 0.001
+  x_l3roty: 0.001
+  x_l3top: 0.001
+  l1topBase: 0.001
+  l2TopMove: 0.001
+  l3TopMove: 0.001
+
+states:
+  CheckTargets:
+    base: RobogamiWorkspaceTargets
+    # From `scripts/check_targets.py targets --arm B-M-S --case x_up`; results go to <targets>_results.csv unless
+    # resultsFile
+    targetsFile: "@WORKSPACE_REPO_DIR@/results/B-M-S_x_up_targets.csv"
+    eeFrame: topCenter
+    stiffness: 20.0
+    weight: 1000.0
+    minTime: 0.5
+    settleSpeed: 0.002
+    settleTime: 0.3
+    timeout: 8.0
+
+  # All targets done: hold the last pose
+  Done:
+    base: Message
+    log: success
+    message: "Workspace check done, see the RobogamiWorkspaceTargets results file"
+
+transitions:
+- [CheckTargets, OK, Done, Auto]
+init: CheckTargets

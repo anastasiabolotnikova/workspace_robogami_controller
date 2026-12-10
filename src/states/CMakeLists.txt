@@ -1,0 +1,5 @@
+add_fsm_state_simple(RobogamiWorkspaceTargets)
+# Uses WorkspaceRobogamiController::maxTorqueStallRatio()
+target_link_libraries(RobogamiWorkspaceTargets PUBLIC WorkspaceRobogamiController)
+
+add_fsm_data_directory(data)

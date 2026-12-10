@@ -1,0 +1,2 @@
+x,y,z,expected,kind,model_distance,reached_x,reached_y,reached_z,error,settled,max_torque_stall_ratio,time
+0.16244,0.22700,0.28273,1,inside,-0.02449,0.162438,0.227,0.282731,2.44633e-06,1,0.291963,6.3

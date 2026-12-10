@@ -1,0 +1,362 @@
+{
+  "B": {
+    "geometric": {
+      "voxel": 0.003,
+      "volume_cm3": 78.7,
+      "shapes": {
+        "ellipsoid": {
+          "params": {
+            "z0": 0.09179,
+            "a": 0.02197,
+            "c": 0.03595
+          },
+          "iou": 0.7099,
+          "missed": 0.202,
+          "extra": 0.1241,
+          "volume_cm3": 72.6
+        },
+        "ellipsoid_3lobed": {
+          "params": {
+            "z0": 0.09106,
+            "a": 0.0233,
+            "c": 0.03254,
+            "e": 0.18406
+          },
+          "iou": 0.803,
+          "missed": 0.1276,
+          "extra": 0.0864,
+          "volume_cm3": 75.5
+        },
+        "half_ellipsoid": {
+          "params": {
+            "z0": 0.06844,
+            "a": 0.0243,
+            "c": 0.06226
+          },
+          "iou": 0.6748,
+          "missed": 0.1979,
+          "extra": 0.1886,
+          "volume_cm3": 78.0
+        },
+        "half_ellipsoid_3lobed": {
+          "params": {
+            "z0": 0.07239,
+            "a": 0.02493,
+            "c": 0.0544,
+            "e": 0.15241
+          },
+          "iou": 0.767,
+          "missed": 0.1567,
+          "extra": 0.0995,
+          "volume_cm3": 74.2
+        },
+        "superellipsoid": {
+          "params": {
+            "z0": 0.08454,
+            "a": 0.02379,
+            "c_top": 0.04545,
+            "c_bottom": 0.03387,
+            "p": 1.49909,
+            "q_top": 2.0153,
+            "q_bottom": 1.07801
+          },
+          "iou": 0.7335,
+          "missed": 0.1646,
+          "extra": 0.1389,
+          "volume_cm3": 76.7
+        },
+        "superellipsoid_3lobed": {
+          "params": {
+            "z0": 0.08233,
+            "a": 0.0253,
+            "c_top": 0.05202,
+            "c_bottom": 0.02969,
+            "p": 1.21533,
+            "q_top": 1.53671,
+            "q_bottom": 0.95955,
+            "e": 0.16708
+          },
+          "iou": 0.8778,
+          "missed": 0.0888,
+          "extra": 0.0381,
+          "volume_cm3": 74.7
+        }
+      },
+      "generated_with": {
+        "samples": 10732,
+        "generated": "2026-12-10",
+        "joint_security_fraction": 0.01
+      }
+    }
+  },
+  "B-M": {
+    "geometric": {
+      "voxel": 0.005,
+      "volume_cm3": 3530.8,
+      "shapes": {
+        "ellipsoid": {
+          "params": {
+            "z0": 0.17727,
+            "a": 0.10242,
+            "c": 0.0761
+          },
+          "iou": 0.7604,
+          "missed": 0.1586,
+          "extra": 0.1065,
+          "volume_cm3": 3346.6
+        },
+        "ellipsoid_3lobed": {
+          "params": {
+            "z0": 0.17525,
+            "a": 0.10387,
+            "c": 0.07665,
+            "e": 0.15888
+          },
+          "iou": 0.8583,
+          "missed": 0.0792,
+          "extra": 0.0728,
+          "volume_cm3": 3508.1
+        },
+        "half_ellipsoid": {
+          "params": {
+            "z0": 0.1245,
+            "a": 0.11066,
+            "c": 0.13726
+          },
+          "iou": 0.7333,
+          "missed": 0.1442,
+          "extra": 0.1671,
+          "volume_cm3": 3611.9
+        },
+        "half_ellipsoid_3lobed": {
+          "params": {
+            "z0": 0.12439,
+            "a": 0.10897,
+            "c": 0.13743,
+            "e": 0.13582
+          },
+          "iou": 0.7988,
+          "missed": 0.1113,
+          "extra": 0.1125,
+          "volume_cm3": 3535.0
+        },
+        "superellipsoid": {
+          "params": {
+            "z0": 0.17977,
+            "a": 0.10691,
+            "c_top": 0.08685,
+            "c_bottom": 0.0805,
+            "p": 1.55262,
+            "q_top": 1.34201,
+            "q_bottom": 2.16706
+          },
+          "iou": 0.775,
+          "missed": 0.1364,
+          "extra": 0.1142,
+          "volume_cm3": 3452.5
+        },
+        "superellipsoid_3lobed": {
+          "params": {
+            "z0": 0.17973,
+            "a": 0.10632,
+            "c_top": 0.08717,
+            "c_bottom": 0.08165,
+            "p": 1.50845,
+            "q_top": 1.33891,
+            "q_bottom": 2.1775,
+            "e": 0.12656
+          },
+          "iou": 0.8758,
+          "missed": 0.079,
+          "extra": 0.0517,
+          "volume_cm3": 3434.3
+        }
+      },
+      "generated_with": {
+        "samples": 1610732,
+        "generated": "2026-12-10",
+        "joint_security_fraction": 0.01
+      }
+    }
+  },
+  "B-M-S": {
+    "geometric": {
+      "voxel": 0.008,
+      "volume_cm3": 26183.7,
+      "shapes": {
+        "ellipsoid": {
+          "params": {
+            "z0": 0.24276,
+            "a": 0.21281,
+            "c": 0.13045
+          },
+          "iou": 0.7305,
+          "missed": 0.1791,
+          "extra": 0.1237,
+          "volume_cm3": 24732.2
+        },
+        "ellipsoid_3lobed": {
+          "params": {
+            "z0": 0.23415,
+            "a": 0.21374,
+            "c": 0.13745,
+            "e": 0.08995
+          },
+          "iou": 0.7646,
+          "missed": 0.1298,
+          "extra": 0.1382,
+          "volume_cm3": 26404.4
+        },
+        "half_ellipsoid": {
+          "params": {
+            "z0": 0.15151,
+            "a": 0.22741,
+            "c": 0.23858
+          },
+          "iou": 0.7912,
+          "missed": 0.1142,
+          "extra": 0.1196,
+          "volume_cm3": 26325.0
+        },
+        "half_ellipsoid_3lobed": {
+          "params": {
+            "z0": 0.15257,
+            "a": 0.22411,
+            "c": 0.23901,
+            "e": 0.08617
+          },
+          "iou": 0.8546,
+          "missed": 0.0839,
+          "extra": 0.072,
+          "volume_cm3": 25870.8
+        },
+        "superellipsoid": {
+          "params": {
+            "z0": 0.19642,
+            "a": 0.22089,
+            "c_top": 0.1967,
+            "c_bottom": 0.05574,
+            "p": 1.63533,
+            "q_top": 2.04647,
+            "q_bottom": 2.61499
+          },
+          "iou": 0.7868,
+          "missed": 0.1389,
+          "extra": 0.0944,
+          "volume_cm3": 25017.3
+        },
+        "superellipsoid_3lobed": {
+          "params": {
+            "z0": 0.19471,
+            "a": 0.21738,
+            "c_top": 0.20424,
+            "c_bottom": 0.05852,
+            "p": 1.47648,
+            "q_top": 2.04783,
+            "q_bottom": 3.50335,
+            "e": 0.08845
+          },
+          "iou": 0.8589,
+          "missed": 0.0948,
+          "extra": 0.0539,
+          "volume_cm3": 25112.1
+        }
+      },
+      "generated_with": {
+        "samples": 6509915,
+        "generated": "2026-12-10",
+        "joint_security_fraction": 0.01
+      }
+    }
+  },
+  "B-M-S-yaw60": {
+    "geometric": {
+      "voxel": 0.008,
+      "volume_cm3": 29133.3,
+      "shapes": {
+        "ellipsoid": {
+          "params": {
+            "z0": 0.22186,
+            "a": 0.22557,
+            "c": 0.14816
+          },
+          "iou": 0.7753,
+          "missed": 0.0901,
+          "extra": 0.1736,
+          "volume_cm3": 31565.3
+        },
+        "ellipsoid_3lobed": {
+          "params": {
+            "z0": 0.21982,
+            "a": 0.22133,
+            "c": 0.14719,
+            "e": 0.04772
+          },
+          "iou": 0.7851,
+          "missed": 0.1039,
+          "extra": 0.1413,
+          "volume_cm3": 30222.8
+        },
+        "half_ellipsoid": {
+          "params": {
+            "z0": 0.13588,
+            "a": 0.2327,
+            "c": 0.25468
+          },
+          "iou": 0.8811,
+          "missed": 0.0594,
+          "extra": 0.0676,
+          "volume_cm3": 29374.0
+        },
+        "half_ellipsoid_3lobed": {
+          "params": {
+            "z0": 0.13696,
+            "a": 0.23204,
+            "c": 0.25374,
+            "e": 0.05123
+          },
+          "iou": 0.9134,
+          "missed": 0.0423,
+          "extra": 0.0485,
+          "volume_cm3": 29312.5
+        },
+        "superellipsoid": {
+          "params": {
+            "z0": 0.14066,
+            "a": 0.23357,
+            "c_top": 0.25381,
+            "c_bottom": 0.00998,
+            "p": 1.91542,
+            "q_top": 1.87435,
+            "q_bottom": 1.89687
+          },
+          "iou": 0.8847,
+          "missed": 0.0618,
+          "extra": 0.0605,
+          "volume_cm3": 29095.4
+        },
+        "superellipsoid_3lobed": {
+          "params": {
+            "z0": 0.14745,
+            "a": 0.22783,
+            "c_top": 0.24061,
+            "c_bottom": 0.01843,
+            "p": 1.9039,
+            "q_top": 2.23933,
+            "q_bottom": 2.3317,
+            "e": 0.05246
+          },
+          "iou": 0.9261,
+          "missed": 0.0435,
+          "extra": 0.0329,
+          "volume_cm3": 28823.0
+        }
+      },
+      "generated_with": {
+        "samples": 6509915,
+        "generated": "2026-12-10",
+        "joint_security_fraction": 0.01
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# python3 scripts/module_collisions.py --yaws "30,30" (B-M-S, 300000 samples, margin 0)
+  big: 10732 configurations, hull radii base 65, top 65, leg1 38, leg2 38, leg3 38, leg1top 38, leg2top 38, leg3top 38
+  medium: 10732 configurations, hull radii base 65, top 65, leg1 38, leg2 38, leg3 38, leg1top 38, leg2top 38, leg3top 38
+  small: 9921 configurations, hull radii base 65, top 65, leg1 38, leg2 38, leg3 38, leg1top 38, leg2top 38, leg3top 38
+    stance contact leg1top/base: -0.6 mm, excluded
+    stance contact leg2top/base: -0.6 mm, excluded
+    stance contact leg3top/base: -0.6 mm, excluded
+    stance contact leg1top/base: -0.6 mm, excluded
+    stance contact leg2top/base: -0.6 mm, excluded
+    stance contact leg3top/base: -0.6 mm, excluded
+    0.0% of samples collide (subset of 20000); first colliding pairs: 
+    55032 cells, 55032 samples tested, 0 cells gave up after 200
+yaws [30.0, 30.0] margin 0 mm: volume 28200 cm3, without inter-module collisions 28200 cm3 (+0.0%) (2559915 samples, 146 s)

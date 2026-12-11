@@ -1,0 +1,9 @@
+B-M-S-yaw60 29133 cm3, B-M-S-yaw30-30 28503 cm3 (geometric); cells more than 1 cell (8 mm) outside the other:
+lost: 527 cm3 (1.8% of B-M-S-yaw60); height 113-169 mm, from the axis 130-227 mm (5-95 %)
+   by height (mm): 113-148: 397, 148-183: 124, 183-218: 5, 218-253: 1, 253-288: 0, 288-323: 0, 323-358: 0, 358-393: 0
+   by azimuth (30 deg bins from the base x axis): 0 26 92 57 0 18 82 51 0 38 95 68
+gained: 423 cm3 (1.5% of B-M-S-yaw60); height 97-137 mm, from the axis 154-235 mm (5-95 %)
+   by height (mm): 113-148: 294, 148-183: 7, 183-218: 2, 218-253: 0, 253-288: 0, 288-323: 0, 323-358: 0, 358-393: 0
+   by azimuth (30 deg bins from the base x axis): 119 0 0 17 132 0 0 16 129 0 0 11
+B-M-S-yaw60: height 113-393 mm, max from the axis 234 mm, x -203-229 mm
+B-M-S-yaw30-30: height 97-393 mm, max from the axis 241 mm, x -202-238 mm

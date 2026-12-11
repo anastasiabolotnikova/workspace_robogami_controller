@@ -78,6 +78,11 @@ targets file. Results:
   it has.
 - **Unturned arm:** misses those 15 by 19-37 mm.
 
+`B-M-S-yaw30-30` (medium 30° on big, small 30° on medium), same steps: `results/B-M-S-yaw30-30_*`. No collisions
+between modules; it loses half as much of B-M-S's lobe tips as `B-M-S-yaw60` and gains less between the lobes
+(`..._vs_B-M-S.txt`, `..._vs_B-M-S-yaw60.txt`). With `connectionYawDeg: [30.0, 30.0]` and `workspace.arm:
+B-M-S-yaw30-30`: 15/15 inside targets reached (0.2 mm), 0/15 outside (20-25 mm short).
+
 The controller warns when `connectionYawDeg` differs from the workspace's yaw. The sweep and collision runs use
 300 000 samples, about 1 % below a full build.
 

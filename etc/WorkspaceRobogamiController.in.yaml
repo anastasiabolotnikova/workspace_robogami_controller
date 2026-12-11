@@ -11,9 +11,6 @@ StatesFiles:
 - "@MC_STATES_RUNTIME_INSTALL_PREFIX@/data"
 VerboseStateFactory: false
 
-MainRobot:
-  name: torso
-
 # Arm, base to tip: big, medium, small (arms in mc_robogami/workspace/workspaces.yaml)
 modules: [big, medium, small]
 # Rotation of each module on the one below about the connection axis, deg, one per connection (as the workspace's

@@ -81,7 +81,8 @@ def compare(path, tolerance):
     rows = list(csv.DictReader(open(path)))
     print(f'{path}: {len(rows)} targets, reached = final error < {tolerance * 1000:.1f} mm')
     print(f'{"kind":8s} {"n":>3s} {"reached":>8s} {"error mm (median, max)":>24s} {"max torque/stall":>17s}')
-    for kind in ('inside', 'torque', 'outside'):
+    kinds = ['inside', 'torque', 'outside'] + sorted({x['kind'] for x in rows} - {'inside', 'torque', 'outside'})
+    for kind in kinds:   # e.g. gain (scripts/gain_targets.py)
         r = [x for x in rows if x['kind'] == kind]
         if not r:
             continue

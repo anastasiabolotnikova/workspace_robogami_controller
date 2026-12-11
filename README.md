@@ -21,6 +21,16 @@ it. When it is done:
 python3 scripts/check_targets.py compare --results results/B-M-S_x_up_targets_results.csv
 ```
 
+Or, without installing, run it headless from the build tree (options and paths: the script's header):
+
+```bash
+scripts/run_headless.sh /tmp/run results/B-M-S-yaw60_x_up_targets.csv --modules "[big, medium, small]" --arm B-M-S-yaw60 --yaw "60.0, 0.0"
+python3 scripts/check_targets.py compare --results /tmp/run/results.csv
+python3 scripts/torque_compare.py /tmp/run/logs/*.bin results/B-M-S-yaw60_x_up_targets.csv --case x_up --modules big medium small --yaw 60 0
+```
+
+`torque_compare.py` compares the Python model's motor torques with the controller's at each target (needs dynamics on).
+
 The script finds mc_robogami's source next to this repo (`../../robot_modules/mc_robogami`), or at
 `$MC_ROBOGAMI_DIR` / `--mc-robogami`.
 
